@@ -1,0 +1,12 @@
+{
+    "KPlugin": {
+        "Name": "Put.io",
+        "Description": "Put.io plugin for KGet",
+        "EnabledByDefault": true,
+        "Id": "kget_putio_plugin",
+        "License": "GPL",
+        "Category": "Service"
+    },
+    "X-KDE-KGet-framework-version": "2",
+    "X-KDE-KGet-rank": "100"
+}
