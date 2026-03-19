@@ -348,6 +348,17 @@ void MainWindow::setupActions()
     actionCollection()->setDefaultShortcut(listLinksAction, QKeySequence(Qt::CTRL | Qt::Key_L));
     connect(listLinksAction, &QAction::triggered, this, &MainWindow::slotShowListLinks);
 
+    QList<QAction*> pluginActionsList;
+    foreach (TransferFactory *factory, KGet::factories()) {
+        const QList<QAction*> facActions = factory->globalActions();
+        for (QAction *action : facActions) {
+            actionCollection()->addAction(action->objectName(), action);
+            pluginActionsList.append(action);
+        }
+    }
+    actionCollection()->addActions(pluginActionsList);
+    plugActionList("plugin_actions", pluginActionsList);
+
     // create the download finished actions which can be displayed in the toolbar
     auto *downloadFinishedActions = new KSelectAction(i18n("After downloads finished action"), this); // TODO maybe with name??
     actionCollection()->addAction("download_finished_actions", downloadFinishedActions);

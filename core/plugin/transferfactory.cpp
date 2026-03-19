@@ -56,6 +56,11 @@ const QList<QAction *> TransferFactory::actions(TransferHandler *handler)
     return QList<QAction *>();
 }
 
+const QList<QAction *> TransferFactory::globalActions()
+{
+    return QList<QAction *>();
+}
+
 TransferDataSource *TransferFactory::createTransferDataSource(const QUrl &srcUrl, const QDomElement &type, QObject *parent)
 {
     Q_UNUSED(srcUrl)

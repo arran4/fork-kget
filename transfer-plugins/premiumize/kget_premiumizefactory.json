@@ -1,0 +1,12 @@
+{
+    "KPlugin": {
+        "Name": "Premiumize",
+        "Description": "Premiumize plugin for KGet",
+        "EnabledByDefault": true,
+        "Id": "kget_premiumize_plugin",
+        "License": "GPL",
+        "Category": "Service"
+    },
+    "X-KDE-KGet-framework-version": "2",
+    "X-KDE-KGet-rank": "100"
+}

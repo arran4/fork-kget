@@ -66,6 +66,8 @@ public:
 
     virtual const QList<QAction *> actions(TransferHandler *handler = nullptr);
 
+    virtual const QList<QAction *> globalActions();
+
     virtual void settingsChanged()
     {
     }

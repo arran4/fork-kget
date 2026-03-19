@@ -1,0 +1,12 @@
+{
+    "KPlugin": {
+        "Name": "TorBox",
+        "Description": "TorBox plugin for KGet",
+        "EnabledByDefault": true,
+        "Id": "kget_torbox_plugin",
+        "License": "GPL",
+        "Category": "Service"
+    },
+    "X-KDE-KGet-framework-version": "2",
+    "X-KDE-KGet-rank": "100"
+}
